@@ -7,6 +7,8 @@
 | sam | Pet sitter | Reader | Storage account `storeroomfatma0909` | Sam needs to find the storage account in the portal. He does not need to change its settings. |
 | sam | Pet sitter | Storage Blob Data Contributor | Container `fridge` | Sam needs to upload and delete food. Data Reader cannot do either. This scope confines those rights to one container. |
 | fatma-accountant | Accountant | Cost Management Reader | Resource group `rg-floor-fatma` | The accountant needs to review costs across this floor without editing budgets or seeing costs across the whole subscription. |
+| fatma-accountant | Accountant | Reader | Storage account only | Allows viewing storage account settings without modifying resources or reading blob contents. |
+
 
 ## Limits of the built-in roles
 
