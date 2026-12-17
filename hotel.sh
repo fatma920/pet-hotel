@@ -94,6 +94,13 @@ az role assignment create \
   --role "Cost Management Reader" \
   --scope "$FLOOR"
 
+# View storage account settings without reading food
+az role assignment create \
+  --assignee-object-id "$ACCOUNTANT" \
+  --assignee-principal-type User \
+  --role "Reader" \
+  --scope "$STOREROOM"
+
 # Display the badge board
 az role assignment list --all \
   --query "[?scope=='$FLOOR' || starts_with(scope,'$FLOOR/')].{Staff:principalName,Badge:roleDefinitionName,Door:scope}" \
