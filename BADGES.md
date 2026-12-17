@@ -11,3 +11,5 @@
 ## Limits of the built-in roles
 
 Storage Blob Data Contributor also permits reading and overwriting blobs and deleting the scoped container. Cost Management Reader includes related read access to budgets and resource metadata. Stricter limits would require custom roles. These rows describe direct assignments only.
+
+| Nora | Night guard | Reader | The floor | Needs to check the storage room at night |

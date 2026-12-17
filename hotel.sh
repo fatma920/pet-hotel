@@ -98,3 +98,8 @@ az role assignment create \
 az role assignment list --all \
   --query "[?scope=='$FLOOR' || starts_with(scope,'$FLOOR/')].{Staff:principalName,Badge:roleDefinitionName,Door:scope}" \
   -o table
+
+# Night guard: walks around at night and checks everything is in place
+az ad user create --display-name "Nora Nightguard" --user-principal-name nora@$DOMAIN \
+  --password "$PW" --force-change-password-next-sign-in true -o table
+az role assignment create --assignee nora@$DOMAIN --role Reader --scope $FLOOR -o table
